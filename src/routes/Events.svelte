@@ -2,7 +2,7 @@
 <div class="grid w-full max-w-7xl mx-auto place-items-center lg:grid-cols-2 gap-5">
 	<div class="card lg:card-side bg-accent text-white max-h-80 shadow-xl max-w-2xl w-full">
 		
-		<figure><img src="static/events/coverphoto.webp" alt="Resonance 2025" /></figure>
+		<figure><img src="/events/coverphoto.webp" alt="Resonance 2025" /></figure>
 		<div class="card-body lg:basis-5/12 shrink-0">
 			<h2 class="card-title text-xl lg:text-3xl">Resonance 2026</h2>
 			<p class="text-md lg:text-lg lg:pt-3">20th Feb - 24th Feb</p>
