@@ -65,7 +65,7 @@
 					<h2 class="card-title">Phone</h2>
 					<span class="w-6"><TiPhone /></span>
 				</div>
-				<a class="link link-hover" href="tel:02241611000">+91 22 41611000</a>
+				<a class="link link-hover" href="tel:022-27771000">022-27771000</a>
 			</div>
 		</div>
 	</div>
