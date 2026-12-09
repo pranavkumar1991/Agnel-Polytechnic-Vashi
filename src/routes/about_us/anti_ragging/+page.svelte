@@ -6,16 +6,16 @@
 		['Department Representative', 'HOD Mechanical Engg.', 'Mrs. Beenu Johnkutty', '9869441160'],
 		['-Do-', 'HOD Civil Engg.', 'Mr. Manvendra Sinha', '9819763770'],
 		['-Do-', 'HOD Electronics & Computer Engineering', 'Mrs. Raji MP', '9867803820'],
-		['-Do-', 'HOD Humanities', 'Mr. Venu Gopala Kurup', '9869353658'],
+		['-Do-', 'HOD Humanities', 'Mr. Venugopal Kurup', '9869353658'],
 		['-Do-', 'I/c HOD Automobile Engg.', 'Mr. Nitin Kulkarni', '7021337916'],
-		["Teachers' Representative", 'Lecturer', 'Mr. Lewis A.', '9004897775'],
+		["Teachers' Representative", 'Lecturer', 'Mr. Lewis Anthony.', '9004897775'],
 		['Non-Reaching Representative', 'Registrar', 'Mrs. Swapnali Thottam', '9969895227'],
-		["Parents' Representative (Gents)", 'Parent (ME3)', 'Mr. Yusuf Pulav', '9820967525'],
-		["Parents' Representative (Ladies)", 'Parent (TE3)', 'Mrs. Neeta Kamble', '9082105691'],
+		["Parents' Representative (Gents)", 'Parent (ME5)', 'Mr. Yusuf Pulav', '9820967525'],
+		["Parents' Representative (Ladies)", 'Parent (TE5)', 'Mrs. Neeta Kamble', '9082105691'],
 		["Students' Representative", 'Student ( AE-5 )', 'Aarya Bhalerao', '9004783103'],
-		["Students' Representative", 'Student (ME-3)', 'Mr. Adrien C', '8655060804'],
-		["Students' Representative", 'Student (AN-5)', 'Ms. Swara Hande', '93272472223'],
-		["Students' Representative", 'Student (CE-3)', 'Ms. Dipshri N', '9324863584']
+		["Students' Representative", 'Student (ME-5)', 'Student', 'Contact'],
+		["Students' Representative", 'Student (AN-5)', 'Student', 'Contact'],
+		["Students' Representative", 'Student (CE-5)', 'Ms. Dipshri N', '9324863584']
 	];
 
 	let squad = [
