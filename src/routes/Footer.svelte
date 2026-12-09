@@ -73,8 +73,8 @@
 				href="https://www.facebook.com/people/Father-Agnel-Polytechnic/100065276178779"><FaFacebook /></a
 			>
 			
-			/*<a class="w-8 cursor-pointer" target="_blank" aria-label="LinkedIn" href="https://www.linkedin.com/company/father-agnel-polytechnic"><FaLinkedin /></a>*/
-			/*<a class="w-8 cursor-pointer" target="_blank" aria-label="Twitter" href="https://twitter.com/fatheragnel"><FaTwitter /></a> */
+			{/*<a class="w-8 cursor-pointer" target="_blank" aria-label="LinkedIn" href="https://www.linkedin.com/company/father-agnel-polytechnic"><FaLinkedin /></a>
+			<a class="w-8 cursor-pointer" target="_blank" aria-label="Twitter" href="https://twitter.com/fatheragnel"><FaTwitter /></a> */}
 		</div>
 	</div>
 </footer>
