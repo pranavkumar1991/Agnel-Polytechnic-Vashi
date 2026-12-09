@@ -66,6 +66,9 @@
 			<a class="w-8 cursor-pointer" target="_blank" aria-label="Instagram" href="https://www.instagram.com/agnel_polytechnic_official/"
 				><FaInstagram /></a
 			>
+			<a class="w-8 cursor-pointer" target="_blank" aria-label="Instagram" href="https://www.instagram.com/apv_council?jplx=cjk5enlvM3JibGk4"
+				><FaInstagram /></a
+			>
 			<a
 				class="w-8 cursor-pointer"
 				target="_blank"
