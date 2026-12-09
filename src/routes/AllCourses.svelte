@@ -8,7 +8,7 @@
 		<figure><img src="/dept_thumbnails/AN_logo.webp" alt="artificial intelligence" /></figure>
 		<div class="card-body">
 			<h2 class="card-title">Artificial Intelligence & Machine Learning (AN)</h2>
-			<p>Intake - 60</p>
+			<p>Intake - 120</p>
 		</div>
 	</a>
 	<a class="card w-96 bg-accent text-white shadow-xl" href="/courses/automobile_engineering">
