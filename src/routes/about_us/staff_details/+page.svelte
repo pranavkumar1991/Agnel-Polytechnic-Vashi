@@ -30,6 +30,7 @@
 		['Mrs. Archana Wasule', 'Lecturer', ['M.Tech', 'Electronics'],'Regular', '14/12/2004', '0years', '21 years'],
 		['Ms. Varsha Meshram', 'Lecturer', ['Masters in Technology', 'Electronics'],'Regular', '14/06/2010', '0 years','17 years'],
 		['Mr. Amol Suryavanshi', 'Lecturer', ['Masters in Engineering', 'Electronics'],'Regular', '18/08/2011', '0 years', '14 years'],
+        ['Ms. Avantika Aher', 'Lecturer', ['M.E Computer (Pursuing)'],'AdHoc', '22/06/2026', '0 years', '2 years'],
 		
 	];
 
@@ -51,8 +52,8 @@
 	let Artificial_Intelligence_Machine_Learning_teaching_staff = [
 		['Ms. Sonali Sherigar', 'Head of Department', ['Masters in Technology'], 'Regular','24/6/1995', '0 years', '25 years'],
 		['Mr. Pranavkumar Bhadane', 'Lecturer', ['M.E Computer '],'Regular', '14/02/2022', '0 years', '12 years'],
-		['Mrs. Ashwini Baviskar', 'Lecturer', ['B.E IT'],'AdHoc', '01/02/2023', '0 years', '3 years'], 
-		['Mrs. Samina Siddique', 'Lecturer', ['M.Tech Computer (Pursuing)'],'AdHoc', '01/09/2023','7 years', '2 years'],
+		['Ms. Namrata Nikam', 'Lecturer', ['M.E Computer (Pursuing)'],'AdHoc', '22/06/2026', '0 years', '4 years'], 
+		['Mrs. Neha Salunkhe', 'Lecturer', ['B.E CS'],'AdHoc', '22/06/2026','0 years', '2 years'],
 		['Ms. Kirti Karande', 'Lecturer', ['M.E Computer (Pursuing)'],'AdHoc', '15/7/2024','3 years', '3 years'],
 		['Ms. Namrata Thakur', 'Lecturer', ['M.E Computer (Pursuing)'],'AdHoc', '17/09/2025', '0 years','8 years'],
 		['Ms. Monali Chandwadkar', 'Lecturer',[ 'B.E Computer'], 'AdHoc','03/03/2025','4 years', '4 years']
