@@ -8,7 +8,7 @@
 		['-Do-', 'HOD Electronics & Computer Engineering', 'Mrs. Raji MP', '9867803820'],
 		['-Do-', 'HOD Humanities', 'Mr. Venugopal Kurup', '9869353658'],
 		['-Do-', 'I/c HOD Automobile Engg.', 'Mr. Nitin Kulkarni', '7021337916'],
-		["Teachers' Representative", 'Lecturer', 'Mr. Lewis Anthony.', '9004897775'],
+		["Teachers' Representative", 'Lecturer', 'Mr. Lewis Anthony', '9004897775'],
 		['Non-Reaching Representative', 'Registrar', 'Mrs. Swapnali Thottam', '9969895227'],
 		["Parents' Representative (Gents)", 'Parent (ME5)', 'Mr. Yusuf Pulav', '9820967525'],
 		["Parents' Representative (Ladies)", 'Parent (TE5)', 'Mrs. Neeta Kamble', '9082105691'],
