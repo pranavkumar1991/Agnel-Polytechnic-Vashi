@@ -13,7 +13,7 @@
 	</div>
 <div class="card lg:card-side bg-accent text-white max-h-80 shadow-xl max-w-2xl w-full">
 		
-		<figure><img src="static/events/coverphoto.webp" alt="Zest 2025" /></figure>
+		<figure><img src="/events/coverphoto.webp" alt="Zest 2026" /></figure>
 		<div class="card-body lg:basis-5/12 shrink-0">
 			<h2 class="card-title text-xl lg:text-3xl">Zest 2026</h2>
 			<p class="text-md lg:text-lg lg:pt-3">20th Feb - 24th Feb</p>
@@ -23,7 +23,7 @@
 		</div>
 	</div>
 <div class="card lg:card-side bg-accent text-white max-h-80 shadow-xl max-w-2xl w-full">
-		<figure><img src="static/events/coverphoto.webp" alt="CodeKratz 2025" /></figure>
+		<figure><img src="/events/coverphoto.webp" alt="CodeKratz 2026" /></figure>
 		<div class="card-body lg:basis-5/12 shrink-0">
 			<h2 class="card-title text-xl lg:text-3xl">CodeKratz 2026</h2>
 			<p class="text-md lg:text-lg lg:pt-3">25th August</p>
@@ -34,7 +34,7 @@
 	</div>
 <div class="card lg:card-side bg-accent text-white max-h-80 shadow-xl max-w-2xl w-full">
 		
-		<figure><img src="static/events/coverphoto.webp" alt="Pitchnova 2025" /></figure>
+		<figure><img src="/events/coverphoto.webp" alt="Pitchnova 2026" /></figure>
 		<div class="card-body lg:basis-5/12 shrink-0">
 			<h2 class="card-title text-xl lg:text-3xl">Pitchnova 2026</h2>
 			<p class="text-md lg:text-lg lg:pt-3">20th Feb - 24th Feb</p>
