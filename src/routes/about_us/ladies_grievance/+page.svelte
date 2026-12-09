@@ -1,7 +1,7 @@
 <script lang="ts">
 	import Staff from './Staff.svelte';
 	let staff = [
-		['Mrs. Jewel Samantha', 'Chairman'],
+		['Mrs. Jewel Samanta', 'Chairman'],
 		['Ms. Roopa Shetty', 'Member'],
 		['Ms. Seema Kshirsagar', 'Member'],
 		['Ms. Malini Pawnday', 'Member'],
