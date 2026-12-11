@@ -75,7 +75,7 @@ export const data: Record<string, DeptData> = {
 		],
 		teachingFacultyQualifications: ['M.E Electronics', 'M.Tech', 'M.Tech', 'PhD', 'M.E', 'M.Tech', 'M.Tech', '','M. Sc. Physics', 'M. Sc. Maths'],
 		nonTeachingFaculty: ['Mr. Manoj Parthe', 'Mr. Kishor Barve', 'Mr. Avadhut Ghadge'], magazine: {
-    title: 'Magzine Summer 2026',
+    title: 'Magazine Summer 2026',
     link: ''
 }
 	},
@@ -105,7 +105,7 @@ export const data: Record<string, DeptData> = {
 			 
 		teachingFacultyQualifications: ['M.E Mechanical', 'M.Tech Mechanical', 'M.E Mechanical', 'M.E CAD/CAM (Pursuing)', 'B.E Automobile','M. Sc. Physics','B.E Civil','M. Sc. Maths M. Phil. ' ],
 		nonTeachingFaculty: ['Mr. Paresh Ranpura', 'Mr. Ganesh Rathod'], magazine: {
-    title: 'Magzine Summer 2026',
+    title: 'Magazine Summer 2026',
     link: 'https://drive.google.com/file/d/1_X85Cd5sxIPVHT6u4nbFlnrA0cPM3KQK/view?usp=sharing'
 }
 	},
@@ -148,7 +148,7 @@ export const data: Record<string, DeptData> = {
 			'M. Sc. Chemistry'
 		],
 		nonTeachingFaculty: ['Mr. Shrikant Shinde', 'Mr. Lahu Surve', 'Mr. Mahesh Suryavanshi'], magazine: {
-   title: 'Magzine Summer 2026',
+   title: 'Magazine Summer 2026',
     link: 'https://drive.google.com/file/d/1f8xPSVH0pyDWtjFRQG1SmFY0v9qOwOCZ/view?usp=sharing'
 }
 	},
@@ -199,7 +199,7 @@ export const data: Record<string, DeptData> = {
 			'M. Sc. Chemistry'
 		],
 		nonTeachingFaculty: ['Mr. Mahesh Salunkhe', 'Mr. Avinash Jage', 'Mr. Mangesh Deshmukh','Pallavi Santosh Chavan'], magazine: {
-    title: 'The Mechwiz Summer 2026',
+    title: 'Magazine Summer 2026',
     link: 'https://drive.google.com/file/d/1eNpWbDXeuZQnO-RSrn-X7gYF_GI0TCGk/view?usp=sharing'
 }
 	}
