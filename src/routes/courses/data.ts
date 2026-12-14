@@ -38,9 +38,11 @@ export const data: Record<string, DeptData> = {
 			'Ms. Namrata Thakur',
 			'Ms. Monali Chandwadkar',
 			'Ms. Namrata Nikam',
-			'Mrs. Neha Salunkhe'			
+			'Mrs. Neha Salunkhe',
+			'Mrs. Nitika Mathur'
+			
 		],
-		teachingFacultyQualifications: ['M.Tech', 'M.E Computer', 'B.E IT', 'M.Tech Computer (Pursuing)', 'M.E Computer (Pursuing)', 'M.E Computer (Pursuing)', 'B.E CS', 'MA in English Literature'],
+		teachingFacultyQualifications: ['M.Tech', 'M.E Computer', 'B.E IT', 'M.Tech Computer (Pursuing)', 'M.E Computer (Pursuing)', 'M.E Computer (Pursuing)', 'B.E CS', 'MA English, B. Ed, ECCED'],
 		nonTeachingFaculty: ['Mr. Vishwas Patil', 'Mrs. Kiran', 'Mr. Sadiq','Mr. Akash Kamble'], magazine: {
     title: 'Meta Verse Summer 2026',
     link: 'https://drive.google.com/file/d/1JgsDTIFrcIWrQpbSDFDRsn4qq9fTs7GJ/view?usp=sharing'
