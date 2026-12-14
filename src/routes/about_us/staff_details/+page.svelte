@@ -70,6 +70,7 @@
 		['Ms. Deepti Kalantri', 'Lecturer', ['Masters in Science', 'Physics'],'Regular', '14/07/2008', '0 years','14 years'],
 		['Ms. Purnima M. Barhate', 'Lecturer', ['Masters in Science', 'Bachelors in Education', 'Masters in Philosophy'],'Regular', '20/07/2011','0 years', '13 years'],
 		['Ms. R.P. Snehalatha', 'Lecturer', ['Masters in Science', 'Bachelors in Education'],'Regular', '06/04/2012', '0 years','10 years'],
+        ['Mrs. Nitika Mathur', 'Lecturer', ['MA English', 'B. Ed, ECCED'],'AdHoc', '01/07/2026', '0 years','4 years'],
 ];
    
 
